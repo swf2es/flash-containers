@@ -49,8 +49,9 @@ you accept the licences. Elsewhere (scripts, CI) set
 `FLASH_CONTAINERS_ACCEPT_LICENSES=yes`, or build once from a terminal with
 `--build`.
 
-This repository is private, and the images must stay so: do not push them
-to a public registry.
+The repository holds only its own scripts; the images hold the runtimes.
+Build them yourself, and never push them to a registry, public or private:
+that would redistribute Adobe's and HARMAN's software.
 
 ## Requirements
 

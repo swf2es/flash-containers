@@ -1,3 +1,9 @@
+# flash-containers (moved)
+
+These containers now live in swf2es itself, under [`oracle/containers/`](https://github.com/swf2es/swf2es/tree/dev/oracle/containers). They are run from TypeScript by `oracle/containers.ts` and `oracle/projector.ts`, so nothing has to be put on `PATH`. This repository is archived and no longer updated.
+
+---
+
 # flash-containers
 
 Flash runtimes in podman or docker containers, as references for

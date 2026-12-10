@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# fp32-debug-container: Flash Player 32's debug projector (Windows, under Wine) in a container of its own.
+# Takes the projector's arguments (a SWF's path or URL); see README.md for
+# FLASH_CONTAINERS_TIMEOUT, FLASH_CONTAINERS_CAPTURE and FLASH_CONTAINERS_VNC.
+set -euo pipefail
+source "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/lib/common.sh"
+fc_main fp32 debug "$@"

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# amxmlc-container: the AIR SDK's amxmlc (mxmlc for AIR, on Linux's Java) in
+# the adl image. Takes amxmlc's arguments. See README.md.
+set -euo pipefail
+source "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/lib/common.sh"
+fc_main adl amxmlc "$@"

@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# adl-container: AIR's adl (the AIR SDK's Windows runtime, under Wine) in a
+# container of its own. Takes adl's arguments; traces come on stderr, as adl
+# gives them under Wine (lines ending in \r\r\n), and adl's exit status is
+# its own. See README.md.
+set -euo pipefail
+source "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/lib/common.sh"
+fc_main adl adl "$@"
